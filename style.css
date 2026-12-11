@@ -1,0 +1,6 @@
+
+/* projetos: sem animação de entrada (visíveis desde o início) */
+.pj,.pj.in{opacity:1;transform:none;transition:none}
+/* painel: abas, lista do hero */
+.ptabs{display:flex;gap:8px;flex-wrap:wrap}.ptabs button{border:1px solid #6B8470;background:none;border-radius:999px;padding:8px 14px;font:600 13px Inter,sans-serif;color:#23321F;cursor:pointer}.ptabs button[aria-selected=true]{background:#23321F;color:#FFF7EA;border-color:#23321F}
+.alist{display:grid;gap:10px}.arow{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center;background:#fff;border:1px solid #d5d9c9;border-radius:10px;padding:8px}.arow img{width:72px;height:72px;object-fit:cover;border-radius:8px}.arow .atit{font-weight:600;font-size:14px}.arow .asub{font-size:12px;color:#5b6654}.arow .abtn{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.arow .abtn button{font:600 12px Inter,sans-serif;padding:6px 10px;border-radius:6px;border:1px solid #6B8470;background:#FFF7EA;color:#23321F;cursor:pointer}.arow .abtn button.danger{background:#836C5D;color:#FFF7EA;border-color:#836C5D}.arow .abtn button:disabled{opacity:.4;cursor:default}
